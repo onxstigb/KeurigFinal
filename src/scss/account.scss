@@ -1,0 +1,217 @@
+.account-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background-color: rgba(0, 0, 0, 0.45);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.account-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.account-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 1001;
+
+    width: 420px;
+    max-width: 90%;
+    height: 100vh;
+    height: 100dvh;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: #fff;
+    box-shadow: -5px 0 20px rgba(0, 0, 0, 0.15);
+
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+
+    overflow-y: auto;
+}
+
+.account-panel.active {
+    transform: translateX(0);
+}
+
+.account-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 22px 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.account-panel-header h2 {
+    margin: 0;
+    color: #473036;
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.account-close {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 5px;
+    background: none;
+    border: none;
+
+    color: #333;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.account-close i {
+    font-size: 18px;
+}
+
+.account-close:hover {
+    color: #8b5967;
+}
+
+.account-panel-content {
+    padding: 25px;
+}
+
+.account-signin {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 16px 12px;
+    margin-bottom: 25px;
+
+    border-radius: 30px;
+    background-color: #473036;
+
+    color: white;
+    text-align: center;
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: background-color 0.2s ease;
+}
+
+.account-signin:hover {
+    background-color: #684650;
+}
+
+.account-promotion {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.account-promotion img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.account-panel-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    padding: 0 25px 30px;
+    margin-top: auto;
+}
+
+.account-footer-button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 14px;
+
+    border: 1px solid #473036;
+    border-radius: 30px;
+
+    color: #473036;
+    background-color: white;
+
+    text-align: center;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: all 0.2s ease;
+}
+
+.account-footer-button:hover {
+    background-color: #473036;
+    color: white;
+}
+
+@media (max-width: 500px) {
+
+    .account-panel {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .account-panel-header {
+        padding: 18px 20px;
+    }
+
+    .account-panel-content {
+        padding: 20px;
+    }
+
+    .account-panel-footer {
+        padding: 0 20px 25px;
+    }
+
+}
+
+// Logged-in account panel
+.account-welcome {
+    text-align: center;
+    color: #333;
+}
+
+.account-welcome h3 {
+    margin: 10px 0 15px;
+    color: #473036;
+    font-size: 22px;
+}
+
+.account-welcome p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.account-user-email {
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.account-signout {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #473036;
+    border-radius: 30px;
+    background: white;
+    color: #473036;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.account-signout:hover {
+    background: #473036;
+    color: white;
+}

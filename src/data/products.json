@@ -1,0 +1,94 @@
+{
+    "CoffeeMakers": [
+        {
+            "id": 0,
+            "name": "K-Duo® Hot & Iced Single Serve & Carafe Coffee Maker (Gen 2)",
+            "imgURL": "images/coffeemaker1.jpg",
+            "price": 219.99,
+            "discountPrice": "109.99",
+            "saleBanner": "",
+            "saleBannerColor": ""
+        },
+        {
+            "id": 1,
+            "name": "K-Supreme Plus® Special Edition Single Serve Coffee Maker",
+            "imgURL": "images/coffeemaker2.jpg",
+            "price": 219.99,
+            "discountPrice": "89.99",
+            "saleBanner": "Kit Deal: $39.99 With a Kit",
+            "saleBannerColor": "redBG"
+        },
+        {
+            "id": 2,
+            "name": "K-Iced Plus® Single Serve Coffee Maker",
+            "imgURL": "images/coffeemaker3.jpg",
+            "price": 149.99,
+            "discountPrice": "59.99",
+            "saleBanner": "Sale — No Coupon Required",
+            "saleBannerColor": "greenBG"
+        },
+        {
+            "id": 3,
+            "name": "Keurig® K-Elite® Single Serve Coffee Maker",
+            "imgURL": "images/coffeemaker4.jpg",
+            "price": 209.99,
+            "discountPrice": "118.99",
+            "saleBanner": "$99.99 — MERRYDEALS",
+            "saleBannerColor": "redBG"
+        },
+        {
+            "id": 4,
+            "name": "Keurig® K-Classic® Coffee Maker",
+            "imgURL": "images/coffeemaker5.jpg",
+            "price": 169.99,
+            "discountPrice": "89.99",
+            "saleBanner": "Sale — No Coupon Required",
+            "saleBannerColor": "greenBG"
+        },
+        {
+            "id": 5,
+            "name": "K-Supreme® Single Serve Coffee Maker Gen 2",
+            "imgURL": "images/coffeemaker6.jpg",
+            "price": 169.99,
+            "discountPrice": "109.99",
+            "saleBanner": "15% off — CyberBrewz",
+            "saleBannerColor": "redBG"
+        },
+        {
+            "id": 6,
+            "name": "K-Mini Plus® Single Serve Coffee Maker",
+            "imgURL": "images/coffeemaker7.jpg",
+            "price": 119.99,
+            "discountPrice": "55.00",
+            "saleBanner": "Sale — No Coupon Required",
+            "saleBannerColor": "greenBG"
+        },
+        {
+            "id": 7,
+            "name": "K-Mini Mate® Plus Coffee Maker",
+            "imgURL": "images/coffeemaker8.jpg",
+            "price": 109.99,
+            "discountPrice": "89.99",
+            "saleBanner": "30% off — CyberBrewz",
+            "saleBannerColor": "purpleBG"
+        },
+        {
+            "id": 8,
+            "name": "K-Mini Mate® Coffee Maker",
+            "imgURL": "images/coffeemaker9.jpg",
+            "price": 89.99,
+            "discountPrice": "49.99",
+            "saleBanner": "Sale — No Coupon Required",
+            "saleBannerColor": "greenBG"
+        },
+        {
+            "id": 9,
+            "name": "K-Slim® Single Serve Coffee Maker",
+            "imgURL": "images/coffeemaker10.jpg",
+            "price": 149.99,
+            "discountPrice": "79.99",
+            "saleBanner": "Sale — No Coupon Required",
+            "saleBannerColor": "greenBG"
+        }
+    ]
+}

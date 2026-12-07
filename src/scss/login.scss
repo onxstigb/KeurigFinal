@@ -1,0 +1,251 @@
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    color: #352b2b;
+    font-family: Arial, sans-serif;
+}
+
+.login-header {
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-header img {
+    display: block;
+    width: 180px;
+    height: auto;
+}
+
+.login-main {
+    flex: 1;
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 35px 25px 60px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+}
+
+.login-form-container {
+    width: 100%;
+    max-width: 375px;
+    margin: 0 auto;
+}
+
+.login-form-container h1 {
+    margin: 0 0 45px;
+    color: #a88b78;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.login-input-group {
+    position: relative;
+    margin-bottom: 28px;
+}
+
+.login-input-group label {
+    position: absolute;
+    top: -10px;
+    left: 16px;
+    padding: 0 5px;
+    background: #fff;
+    color: #514646;
+    font-size: 14px;
+    z-index: 1;
+}
+
+.login-input-group input {
+    width: 100%;
+    height: 62px;
+    padding: 12px 18px;
+    box-sizing: border-box;
+    border: 2px solid #352b2b;
+    border-radius: 35px;
+    outline: none;
+    background: white;
+    color: #222;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.login-input-group input:focus {
+    border-color: #795b5b;
+}
+
+.login-input-group[hidden] {
+    display: none;
+}
+
+.login-submit {
+    width: 100%;
+    height: 61px;
+    margin-top: 0;
+    border: none;
+    border-radius: 35px;
+    background: #3b2c2e;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.login-submit:hover {
+    background: #594044;
+}
+
+.login-error {
+    color: #bd2929;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.login-create-account {
+    margin-top: 22px;
+    color: #292929;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+.login-create-account a {
+    margin-left: 5px;
+    color: #222;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.login-promotion {
+    width: 340px;
+    height: 505px;
+    padding: 25px 20px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background: #f3eddf;
+    text-align: center;
+}
+
+.login-promotion-content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-promotion img {
+    display: block;
+    width: 340px;
+    height: 505px;
+    margin-top: auto;
+    object-fit: contain;
+}
+
+.login-footer {
+    min-height: 90px;
+    padding: 20px 25px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    border-top: 1px solid #ccc;
+    color: #333;
+    font-size: 13px;
+    font-style: italic;
+    letter-spacing: 0.3px;
+}
+
+.login-footer p {
+    margin: 0;
+}
+
+.login-footer nav {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.login-footer a {
+    color: #333;
+    text-decoration: none;
+}
+
+.login-footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 850px) {
+
+    .login-main {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .login-form-container {
+        max-width: 400px;
+    }
+
+    .login-promotion {
+        width: 100%;
+        max-width: 340px;
+        margin: 0 auto;
+    }
+
+    .login-footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .login-main {
+        padding: 30px 20px 45px;
+    }
+
+    .login-create-account {
+        font-size: 13px;
+    }
+
+    .login-footer {
+        font-size: 11px;
+    }
+
+    .login-footer nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
+
+// Signup
+.signup-terms {
+    max-width: 350px;
+    margin: 175px auto 0;
+    color: #292929;
+    font-size: 15px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.signup-terms a {
+    color: #292929;
+    text-decoration: underline;
+}
+
+@media (max-width: 850px) {
+    .signup-terms {
+        margin-top: 35px;
+    }
+}
