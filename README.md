@@ -114,7 +114,7 @@ npm run dev
 
 **Web4 Deployment:** https://in-info-web4.luddy.indianapolis.iu.edu/~obrookin/KeurigFinal/#home
 
-**GitHub Repository:** [Add GitHub Repository URL here]
+**GitHub Repository:** https://github.com/onxstigb/KeurigFinal
 
 ## Project Information
 
